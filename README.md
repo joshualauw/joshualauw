@@ -16,7 +16,7 @@
 
 ## 🚀 Here are some side projects that I build:
 
-- [Cebete](https://github.com/joshualauw/cebete) - Personal CBT tracker based on a book
+- [Lumi CBT](https://github.com/joshualauw/lumi-cbt) - Personal CBT tracker based on a therapy book
 - [Kayu Ping](https://github.com/joshualauw/kayu-ping-next) - Inventory management dashboard for wood broker business
 - [Tecma](https://github.com/joshualauw/tecma) - Tenant communication tool using nextjs and whatsapp API
 - [Alta](https://github.com/joshualauw/alta) - A RAG dashboard to store your knowledge base
